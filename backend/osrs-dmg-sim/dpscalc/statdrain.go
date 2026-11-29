@@ -2,6 +2,9 @@ package dpscalc
 
 import "slices"
 
+var bork = 16640
+var smorks = 16641
+
 var tfaMindef = map[int]int{
 	//archive
 	16659: 156,
@@ -11,8 +14,8 @@ var tfaMindef = map[int]int{
 	16652: 120,
 
 	//bork and smork
-	16640: 180,
-	16641: 0,
+	bork:   180,
+	smorks: 0,
 
 	//moia
 	16667: 117,

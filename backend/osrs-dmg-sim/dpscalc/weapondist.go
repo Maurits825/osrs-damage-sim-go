@@ -336,6 +336,7 @@ func getAttackDistribution(player *Player, accuracy float32, maxHit int) *attack
 	}
 
 	applyLimiters(player, attackDistribution)
+	applyFlatArmour(player, attackDistribution)
 
 	return attackDistribution
 }
@@ -400,4 +401,25 @@ func applyLimiters(player *Player, attackDistribution *attackdist.AttackDistribu
 	}
 
 	//TODO kraken ranged, vasa crystal mage, olm hands,
+}
+
+func applyFlatArmour(player *Player, attackDistribution *attackdist.AttackDistribution) {
+	flatArmour := 0
+	switch player.Npc.id {
+	case smorks:
+		flatArmour = 2
+	case bork:
+		flatArmour = 8
+	}
+
+	if flatArmour > 0 {
+		for _, dist := range attackDistribution.Distributions {
+			for _, hits := range dist.Hits {
+				for i, h := range hits.Hitsplats {
+					r := max(0, h-flatArmour)
+					hits.Hitsplats[i] = r
+				}
+			}
+		}
+	}
 }
