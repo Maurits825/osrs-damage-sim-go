@@ -48,6 +48,9 @@ const (
 	dragonArrows  = 11212
 	rubyDBolts    = 21944
 	diamondDBolts = 21946
+
+	ascensionCrossbow = 34681
+	ascDiamondBolts   = 34696
 )
 
 const (
@@ -83,8 +86,8 @@ var meleeCrushWeapons = []int{blicky, scythe, inqMace, elderMaul, abbysalBludgeo
 var meleeSpecWeapons = []int{fang, bandosGodsword, armadylGodsword, abbysalDagger, crystalHalberd, voidwaker, dragonClaws, dragonWarhammer, crimsonKisten}
 
 //TODO bowfa has to be with crystal armour, crystal armour is only good with bowfa
-var rangedWeapons = []int{tbow, blowpipe, zaryteCrossbow, bowfa}
-var rangedAmmo = []int{dragonArrows, rubyDBolts, diamondDBolts}
+var rangedWeapons = []int{tbow, blowpipe, zaryteCrossbow, bowfa, ascensionCrossbow}
+var rangedAmmo = []int{dragonArrows, rubyDBolts, diamondDBolts, ascDiamondBolts}
 var rangedSpecWeapons = []int{blowpipe, zaryteCrossbow}
 
 var magicWeapons = []int{shadowStaff, sangStaff, harmStaff, eyeOfAyak}
