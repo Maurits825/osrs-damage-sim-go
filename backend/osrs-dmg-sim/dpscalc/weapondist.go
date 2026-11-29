@@ -288,7 +288,7 @@ func getAttackDistribution(player *Player, accuracy float32, maxHit int) *attack
 		attackDistribution.ScaleDamage(10000+float32(demonbaneFactor)*player.Npc.demonbaneVulnerability, 10000)
 	}
 
-	if player.IsEquipped(crimsonBludgeon) && style.IsMeleeStyle() && isSpecial {
+	if player.IsEquipped(crimsonKisten) && style.IsMeleeStyle() && isSpecial {
 		specDist := &attackdist.HitDistribution{Hits: []attackdist.WeightedHit{
 			{
 				Probability: float32(math.Pow(float64(1-accuracy), 4)),
@@ -305,10 +305,6 @@ func getAttackDistribution(player *Player, accuracy float32, maxHit int) *attack
 			effectMin := int(minHitMult * float32(baseMaxHit))
 			effectMax := int(maxHitMult * float32(baseMaxHit))
 
-			if r == 3 { //TODO is this what is meant? or is it post mult?
-				effectMax = effectMax - 1
-			}
-
 			dist := attackdist.GetLinearHitDistribution(1.0, effectMin, effectMax)
 			dist.ScaleProbability(float32(acc))
 			specDist.Hits = append(specDist.Hits, dist.Hits...)
@@ -317,7 +313,30 @@ func getAttackDistribution(player *Player, accuracy float32, maxHit int) *attack
 		attackDistribution.SetSingleAttackDistribution(specDist)
 	}
 
+	if player.equippedGear.isEquipped(blicky) && player.inputGearSetup.GearSetup.AttackStyle != "Smash (Crush/Aggressive)" && player.combatStyle.CombatStyleType.IsMeleeStyle() {
+		rolls := float64(2)
+		if player.Npc.DefensiveStats.stab > player.Npc.DefensiveStats.crush {
+			rolls++
+		}
+		if player.Npc.DefensiveStats.slash > player.Npc.DefensiveStats.crush {
+			rolls++
+		}
+
+		cumProb := 0.0
+		for i := range attackDistribution.Distributions[0].Hits {
+			if i == 0 {
+				continue
+			}
+
+			prevProb := cumProb
+			cumProb += float64(attackDistribution.Distributions[0].Hits[i].Probability) / float64(accuracy)
+			attackDistribution.Distributions[0].Hits[i].Probability = accuracy * (float32(math.Pow(cumProb, rolls)) - float32(math.Pow(prevProb, rolls)))
+		}
+
+	}
+
 	applyLimiters(player, attackDistribution)
+	applyFlatArmour(player, attackDistribution)
 
 	return attackDistribution
 }
@@ -333,6 +352,10 @@ func applyNonRubyBoltEffects(player *Player, baseHitDist *attackdist.HitDistribu
 
 	if player.equippedGear.isAnyEquipped(enchantedDiamondBolts) && style == Ranged {
 		effectChance := float32(0.1 * kandarinFactor)
+		if player.IsEquipped(ascensionCrossbow) {
+			effectChance /= 2
+		}
+
 		zcbFactor := 15
 		if player.equippedGear.isEquipped(zaryteCrossbow) {
 			zcbFactor = 26
@@ -378,4 +401,25 @@ func applyLimiters(player *Player, attackDistribution *attackdist.AttackDistribu
 	}
 
 	//TODO kraken ranged, vasa crystal mage, olm hands,
+}
+
+func applyFlatArmour(player *Player, attackDistribution *attackdist.AttackDistribution) {
+	flatArmour := 0
+	switch player.Npc.id {
+	case smorks:
+		flatArmour = 2
+	case bork:
+		flatArmour = 8
+	}
+
+	if flatArmour > 0 {
+		for _, dist := range attackDistribution.Distributions {
+			for _, hits := range dist.Hits {
+				for i, h := range hits.Hitsplats {
+					r := max(0, h-flatArmour)
+					hits.Hitsplats[i] = r
+				}
+			}
+		}
+	}
 }

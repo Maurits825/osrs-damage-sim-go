@@ -2,6 +2,32 @@ package dpscalc
 
 import "slices"
 
+var bork = 16640
+var smorks = 16641
+
+var tfaMindef = map[int]int{
+	//archive
+	16659: 156,
+	16660: 156,
+
+	//ezekiel
+	16652: 120,
+
+	//bork and smork
+	bork:   180,
+	smorks: 0,
+
+	//moia
+	16667: 117,
+
+	//xarth
+	16684: 102,
+
+	16673: 129, //oc p1
+	16675: 0,   //oc p2
+	16677: 150, //oc p3
+}
+
 func getMinDefence(npc *Npc) int {
 	if slices.Contains(verzikIds, npc.id) || npc.name == "Vardorvis" {
 		return npc.CombatStats.Defence
@@ -35,6 +61,10 @@ func getMinDefence(npc *Npc) int {
 	}
 	if slices.Contains(araxxor, npc.id) {
 		return 90
+	}
+
+	if minDef, exists := tfaMindef[npc.id]; exists {
+		return minDef
 	}
 
 	// no limit
@@ -85,7 +115,7 @@ func (npc *Npc) ApplyStatDrain(statsDrains []StatDrain) {
 		case Ralos:
 			for range statDrain.Value {
 				currentDefence := npc.CombatStats.Defence
-				defence := currentDefence - int(npc.CombatStats.Magic/10)
+				defence := currentDefence - int(npc.CombatStats.Magic/8)
 				npc.CombatStats.Defence = max(minDefence, defence)
 			}
 		case EyeofAyak:

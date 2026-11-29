@@ -46,6 +46,13 @@ CUSTOM_NAME_MAP = {
 
     "11756": "Tumeken's Warden (core phase)",
     "11762": "Tumeken's Warden (final phase)",
+
+    "16659": "Archive Guardian (flying)",
+    "16660": "Archive Guardian (grounded)",
+
+    "16673": "Ocellus (P1)",
+    "16675": "Ocellus (P2)",
+    "16677": "Ocellus (P3)",
 }
 
 

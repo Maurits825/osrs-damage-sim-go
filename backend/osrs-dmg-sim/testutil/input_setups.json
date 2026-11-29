@@ -1,6 +1,6 @@
 {
   "Vorkath max dhcb": {
-    "expectedDps": 11.529653,
+    "expectedDps": 11.653961,
     "inputSetup": {
       "globalSettings": {
         "iterations": 10000,
@@ -109,7 +109,7 @@
     }
   },
   "Cerb max scythe inq slayer": {
-    "expectedDps": 12.634607,
+    "expectedDps": 13.005208,
     "inputSetup": {
       "globalSettings": {
         "iterations": 10000,
@@ -215,7 +215,7 @@
     }
   },
   "Olm max tbow": {
-    "expectedDps": 11.724658,
+    "expectedDps": 11.709569,
     "inputSetup": {
       "globalSettings": {
         "iterations": 10000,
@@ -1048,7 +1048,7 @@
     }
   },
   "Olm melee hand scythe crush 1 dwh 50 bgs": {
-    "expectedDps": 11.596047,
+    "expectedDps": 11.688951,
     "inputSetup": {
       "globalSettings": {
         "iterations": 10000,
@@ -1152,7 +1152,7 @@
     }
   },
   "Sote 3 man max rapier 3 dwh": {
-    "expectedDps": 8.967832,
+    "expectedDps": 9.196733,
     "inputSetup": {
       "globalSettings": {
         "iterations": 1000,
@@ -1358,7 +1358,7 @@
     }
   },
   "Tekton CM inquisitor mace": {
-    "expectedDps": 5.5536447,
+    "expectedDps": 5.564345,
     "inputSetup": {
       "globalSettings": {
         "iterations": 1000,
@@ -1586,7 +1586,7 @@
     }
   },
   "Ice demon max tbow": {
-    "expectedDps": 3.807845,
+    "expectedDps": 3.824983,
     "inputSetup": {
       "globalSettings": {
         "npc": {
@@ -1811,7 +1811,7 @@
     }
   },
   "Zulrah max tbow ranging pot": {
-    "expectedDps": 9.099011,
+    "expectedDps": 9.085035,
     "inputSetup": {
       "globalSettings": {
         "npc": {
@@ -2149,7 +2149,7 @@
     }
   },
   "Vardorvis max soulreaper axe bellator": {
-    "expectedDps": 7.5427566,
+    "expectedDps": 7.749256,
     "inputSetup": {
       "globalSettings": {
         "npc": {
@@ -2461,7 +2461,7 @@
     }
   },
   "Zulrah max karil amulet damned": {
-    "expectedDps": 4.568101,
+    "expectedDps": 4.730556,
     "inputSetup": {
       "globalSettings": {
         "npc": {
@@ -3619,7 +3619,7 @@
     }
   },
   "Ralos void maiden 1 ralos": {
-    "expectedDps": 5.668469,
+    "expectedDps": 5.715376,
     "inputSetup": {
       "globalSettings": {
         "npc": {
@@ -4664,7 +4664,7 @@
     }
   },
   "Max inq crimson spec phosani": {
-    "expectedDps": 10.522679,
+    "expectedDps": 24.952820,
     "inputSetup": {
       "multiNpcs": [],
       "globalSettings": {
@@ -4783,9 +4783,146 @@
               "name": "Dragon dart",
               "id": 11230
             },
-            "attackStyle": "Hack (Slash/Aggressive)",
+            "attackStyle": "Pummel (Crush/Aggressive)",
             "spell": null,
             "isSpecial": true,
+            "prayers": [
+              "piety"
+            ],
+            "isOnSlayerTask": true,
+            "isInWilderness": true,
+            "currentHp": 1,
+            "miningLvl": 99,
+            "isKandarinDiary": true,
+            "isMarkOfDarkness": true,
+            "isSunfireRunes": false
+          }
+        }
+      ],
+      "enableDebugTrack": false
+    }
+  },
+  "Max blicky phosani": {
+    "expectedDps": 12.466588,
+    "inputSetup": {
+      "multiNpcs": [],
+      "globalSettings": {
+        "npc": {
+          "name": "Phosani's Nightmare",
+          "hitpoints": 3200,
+          "att": 150,
+          "str": 150,
+          "def": 150,
+          "mage": 150,
+          "range": 150,
+          "attbns": 220,
+          "strbns": 274,
+          "amagic": 220,
+          "mbns": 162,
+          "arange": 220,
+          "rngbns": 162,
+          "dstab": 120,
+          "dslash": 180,
+          "dcrush": 40,
+          "dmagic": 600,
+          "dlight": 600,
+          "dstandard": 600,
+          "dheavy": 600,
+          "combat": 1024,
+          "size": 5,
+          "id": "9416"
+        },
+        "teamSize": 1,
+        "accuracyBuff": false,
+        "minDefence": false,
+        "forceSalve": false,
+        "raidLevel": 0,
+        "pathLevel": 0,
+        "overlyDraining": false,
+        "coxScaling": {
+          "partyMaxCombatLevel": 126,
+          "partyAvgMiningLevel": 99,
+          "partyMaxHpLevel": 99,
+          "isChallengeMode": false
+        }
+      },
+      "inputGearSetups": [
+        {
+          "gearSetupSettings": {
+            "statDrains": [],
+            "boosts": [
+              "super_combat"
+            ],
+            "combatStats": {
+              "attack": 99,
+              "strength": 99,
+              "ranged": 99,
+              "magic": 99,
+              "hitpoints": 99,
+              "defence": 99
+            },
+            "attackCycle": 0,
+            "trailblazerRelics": [],
+            "ragingEchoesSettings": {
+              "combatMasteries": {
+                "meleeTier": 0,
+                "rangeTier": 0,
+                "mageTier": 0
+              }
+            }
+          },
+          "gearSetup": {
+            "setupName": "Obligator",
+            "presetName": null,
+            "gear": {
+              "0": {
+                "name": "Inquisitor's great helm",
+                "id": 24419
+              },
+              "1": {
+                "name": "Infernal max cape",
+                "id": 21285
+              },
+              "2": {
+                "name": "Amulet of rancour",
+                "id": 29801
+              },
+              "3": {
+                "name": "Obligator",
+                "id": 34715
+              },
+              "4": {
+                "name": "Inquisitor's hauberk",
+                "id": 24420
+              },
+              "7": {
+                "name": "Inquisitor's plateskirt",
+                "id": 24421
+              },
+              "9": {
+                "name": "Ferocious gloves",
+                "id": 22981
+              },
+              "10": {
+                "name": "Avernic treads (max)",
+                "id": 31097
+              },
+              "12": {
+                "name": "Ultor ring",
+                "id": 28307
+              },
+              "13": {
+                "name": "Rada's blessing 4",
+                "id": 22947
+              }
+            },
+            "blowpipeDarts": {
+              "name": "Dragon dart",
+              "id": 11230
+            },
+            "attackStyle": "Thrust (Crush/Aggressive)",
+            "spell": null,
+            "isSpecial": false,
             "prayers": [
               "piety"
             ],

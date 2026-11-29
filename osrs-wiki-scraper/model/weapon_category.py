@@ -91,6 +91,11 @@ class WeaponCategory(Enum):
         AttackStyle("Accurate (Magic/Accurate)", AttackType.MAGIC, CombatStyle.ACCURATE),
         AttackStyle("Longrange (Magic/Longrange)", AttackType.MAGIC, CombatStyle.LONGRANGE)
     ]
+    POWERED_BOOK = [
+        AttackStyle("Accurate (Magic/Accurate)", AttackType.MAGIC, CombatStyle.ACCURATE),
+        AttackStyle("Accurate (Magic/Accurate)", AttackType.MAGIC, CombatStyle.ACCURATE),
+        AttackStyle("Longrange (Magic/Longrange)", AttackType.MAGIC, CombatStyle.LONGRANGE)
+    ]
     SALAMANDER = [
         AttackStyle("Scorch (Slash/Aggressive)", AttackType.SLASH, CombatStyle.AGGRESSIVE),
         AttackStyle("Flare (Ranged/Accurate)", AttackType.RANGED, CombatStyle.ACCURATE),
@@ -154,4 +159,9 @@ class WeaponCategory(Enum):
         AttackStyle("Chop (Slash/Accurate)", AttackType.SLASH, CombatStyle.ACCURATE),
         AttackStyle("Slash (Slash/Aggressive)", AttackType.SLASH, CombatStyle.AGGRESSIVE),
         AttackStyle("Block (Slash/Defensive)", AttackType.SLASH, CombatStyle.DEFENSIVE)
+    ]
+    EXTENDING_CHAIN_MACE = [
+        AttackStyle("Thrust (Crush/Accurate)", AttackType.CRUSH, CombatStyle.ACCURATE),
+        AttackStyle("Thrust (Crush/Aggressive)", AttackType.CRUSH, CombatStyle.AGGRESSIVE),
+        AttackStyle("Smash (Crush/Aggressive)", AttackType.CRUSH, CombatStyle.AGGRESSIVE),
     ]

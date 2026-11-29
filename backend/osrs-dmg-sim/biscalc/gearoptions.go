@@ -38,6 +38,12 @@ func (gear gearSetup) isValid() bool {
 
 	//check ammo, TODO a bit scuffed
 	ammoName := allItems[gear[dpscalc.Ammo].Id].Name
+
+	if weaponId == ascensionCrossbow && gear[dpscalc.Ammo].Id != ascDiamondBolts ||
+		weaponId != ascensionCrossbow && gear[dpscalc.Ammo].Id == ascDiamondBolts {
+		return false
+	}
+
 	switch allItems[weaponId].WeaponCategory {
 	case "CROSSBOW":
 		if !strings.Contains(ammoName, "bolts") {
