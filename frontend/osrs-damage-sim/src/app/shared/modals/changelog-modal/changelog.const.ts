@@ -5,6 +5,10 @@ interface logData {
 
 export const changeLogData: logData[] = [
   {
+    title: '19 November 2026',
+    body: ['TFA & summer sweep up'],
+  },
+  {
     title: '14 July 2026',
     body: ['Blood moon rises update'],
   },

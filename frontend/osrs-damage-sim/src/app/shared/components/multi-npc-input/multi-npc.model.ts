@@ -28,6 +28,11 @@ export const TOA_NPC_IDS: MultiNpcPreset = {
   ids: ['11778', '11719', '11730', '11789', '11797', '11751', '11753', '11761'],
 };
 
+export const TFA_NPC_IDS: MultiNpcPreset = {
+  name: 'The Fractured Archive',
+  ids: ['16659', '16660', '16652', '16640', '16641', '16667', '16665', '16643', '16684', '16673', '16675', '16677'],
+};
+
 export const INFERNO_NPC_IDS: MultiNpcPreset = {
   name: 'Inferno',
   ids: ['7692', '7693', '7697', '7698', '7699', '7700', '7706'],
@@ -54,6 +59,7 @@ export const ALL_MULTI_NPC_PRESETS: MultiNpcPreset[] = [
   COX_MELEE_NPC_IDS,
   COX_MAGE_RANGE_NPC_IDS,
   TOA_NPC_IDS,
+  TFA_NPC_IDS,
   INFERNO_NPC_IDS,
   COLO_NPC_IDS,
   NEX_NPC_IDS,

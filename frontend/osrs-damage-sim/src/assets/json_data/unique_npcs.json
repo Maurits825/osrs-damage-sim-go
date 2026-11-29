@@ -1734,7 +1734,7 @@
   "id": "4096"
  },
  {
-  "name": "Archive Guardian",
+  "name": "Archive Guardian (flying)",
   "isFlying": true,
   "hitpoints": 550,
   "att": 250,
@@ -1760,7 +1760,7 @@
   "id": "16659"
  },
  {
-  "name": "Archive Guardian",
+  "name": "Archive Guardian (grounded)",
   "isNo": true,
   "hitpoints": 1100,
   "att": 250,
@@ -21353,7 +21353,7 @@
   "id": "7416"
  },
  {
-  "name": "Ocellus",
+  "name": "Ocellus (P1)",
   "isDemon": true,
   "hitpoints": 2500,
   "att": 1,
@@ -21377,7 +21377,7 @@
   "id": "16673"
  },
  {
-  "name": "Ocellus",
+  "name": "Ocellus (P2)",
   "hitpoints": 1000,
   "att": 1,
   "str": 1,
@@ -21395,7 +21395,7 @@
   "id": "16675"
  },
  {
-  "name": "Ocellus",
+  "name": "Ocellus (P3)",
   "isDemon": true,
   "hitpoints": 5250,
   "att": 325,

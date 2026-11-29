@@ -69024,7 +69024,7 @@
   "elementalweaknesstype": "air"
  },
  "16659": {
-  "name": "Archive Guardian",
+  "name": "Archive Guardian (flying)",
   "isFlying": true,
   "hitpoints": 550,
   "att": 250,
@@ -69049,7 +69049,7 @@
   "elementalweaknesstype": "fire"
  },
  "16660": {
-  "name": "Archive Guardian",
+  "name": "Archive Guardian (grounded)",
   "isNo": true,
   "hitpoints": 1100,
   "att": 250,
@@ -69188,7 +69188,7 @@
   "elementalweaknesstype": "fire"
  },
  "16673": {
-  "name": "Ocellus",
+  "name": "Ocellus (P1)",
   "isDemon": true,
   "hitpoints": 2500,
   "att": 1,
@@ -69211,7 +69211,7 @@
   "size": 3
  },
  "16674": {
-  "name": "Ocellus",
+  "name": "Ocellus (P1)",
   "isDemon": true,
   "hitpoints": 2500,
   "att": 1,
@@ -69234,7 +69234,7 @@
   "size": 3
  },
  "16675": {
-  "name": "Ocellus",
+  "name": "Ocellus (P2)",
   "hitpoints": 1000,
   "att": 1,
   "str": 1,
@@ -69251,7 +69251,7 @@
   "size": 3
  },
  "16676": {
-  "name": "Ocellus",
+  "name": "Ocellus (P2)",
   "hitpoints": 1000,
   "att": 1,
   "str": 1,
@@ -69268,7 +69268,7 @@
   "size": 3
  },
  "16677": {
-  "name": "Ocellus",
+  "name": "Ocellus (P3)",
   "isDemon": true,
   "hitpoints": 5250,
   "att": 325,
