@@ -196,7 +196,7 @@
  "desert heat": [
   "AoE"
  ],
- "Amulet of the damned": [
+ "Amulet of the Damned": [
   "AotD"
  ],
  "Arcane spirit shield": [
@@ -225,6 +225,9 @@
  "Kree'arra": [
   "Arma",
   "Arm"
+ ],
+ "Ascension crossbows": [
+  "Asc"
  ],
  "Asgarnia": [
   "Asg"
@@ -322,8 +325,7 @@
   "B",
   "Bil",
   "GP",
-  "Green cash stack",
-  "K"
+  "Green cash stack"
  ],
  "Bones to Bananas": [
   "B2B",
@@ -440,10 +442,12 @@
   "BK"
  ],
  "Blade of Saeldor": [
-  "Blade"
+  "Blade",
+  "Salad blade"
  ],
  "Arkan blade": [
-  "Blade"
+  "Blade",
+  "Salad blade"
  ],
  "Ice Blitz": [
   "Blitz"
@@ -473,12 +477,13 @@
  ],
  "Dual macuahuitl": [
   "Boppers",
-  "Dualies"
+  "Dualies",
+  "Maracas"
  ],
  "Boss kill count": [
   "Boss kc"
  ],
- "Bow of faerdhinen": [
+ "Bow of Faerdhinen": [
   "Bowfa",
   "Bofa",
   "FBow"
@@ -646,8 +651,7 @@
   "BDR"
  ],
  "Karambwan": [
-  "Bwan",
-  "Karam"
+  "Bwan"
  ],
  "The Gauntlet": [
   "(c)",
@@ -1618,15 +1622,18 @@
   "Hally"
  ],
  "Food": [
-  "Hard food"
+  "Hard food",
+  "te"
  ],
  "attack delay": [
-  "Hard food"
+  "Hard food",
+  "te"
  ],
  "fish": [
-  "Hard food"
+  "Hard food",
+  "te"
  ],
- "Harmonised nightmare staff": [
+ "Harmonised Nightmare staff": [
   "Harm",
   "Harmo"
  ],
@@ -1968,7 +1975,7 @@
   "RC Pker",
   "EVoid"
  ],
- "Volatile nightmare staff": [
+ "Volatile Nightmare staff": [
   "Voli",
   "Volly",
   "Vola"
@@ -1983,8 +1990,7 @@
   "VV"
  ],
  "Voidwaker": [
-  "VW",
-  "Korasi"
+  "VW"
  ],
  "Group Ironman Mode#Unranked Group Ironman": [
   "UGIM"
@@ -2046,6 +2052,9 @@
  "Tormented Demon": [
   "TDs"
  ],
+ "Tick eating": [
+  "te"
+ ],
  "Tears of Guthix": [
   "Tears",
   "ToG"
@@ -2058,6 +2067,12 @@
  ],
  "Kraken tentacle": [
   "Tent"
+ ],
+ "Twinflame staff": [
+  "TFS"
+ ],
+ "Telekinetic Grab": [
+  "TG"
  ],
  "Thermonuclear smoke devil": [
   "Thermy"
@@ -2074,7 +2089,7 @@
   "Raids 3",
   "Raids 4"
  ],
- "Tome of fire": [
+ "Tome of Fire": [
   "Tome",
   "ToF"
  ],
@@ -2100,7 +2115,7 @@
  "Dragon full helm (g)": [
   "Transmog"
  ],
- "Tzrek-jad#JalRek-Jad": [
+ "TzRek-Jad#JalRek-Jad": [
   "Transmog"
  ],
  "JalRek-Jad": [
@@ -2115,9 +2130,6 @@
  ],
  "multi-way combat": [
   "Safer"
- ],
- "Blade of saeldor": [
-  "Salad blade"
  ],
  "Xerician robes": [
   "Salad robes"
@@ -2160,7 +2172,7 @@
   "Skim",
   "Skimmy"
  ],
- "Scorching Bow": [
+ "Scorching bow": [
   "Scobo",
   "Scobow"
  ],
@@ -2170,7 +2182,7 @@
  "Scythe": [
   "Scy"
  ],
- "Scythe of vitur": [
+ "Scythe of Vitur": [
   "Scy"
  ],
  "Seers' Village": [
@@ -2233,13 +2245,10 @@
   "Skiller",
   "Pure"
  ],
- "Sniping": [
-  "Snipe"
- ],
  "Shield of Arrav": [
   "SoA"
  ],
- "Staff of light": [
+ "Staff of Light": [
   "SoL"
  ],
  "food": [
@@ -2256,7 +2265,7 @@
   "Sot",
   "Sote"
  ],
- "Staff of the dead": [
+ "Staff of the Dead": [
   "SotD"
  ],
  "Song of the Elves": [
@@ -2374,7 +2383,7 @@
   "SW",
   "sw"
  ],
- "Trident of the swamp": [
+ "Trident of the Swamp": [
   "Swamp"
  ],
  "special attack": [
@@ -2401,60 +2410,10 @@
   "Sword",
   "Swordy"
  ],
- "Karil the Tainted's equipment": [
-  "K"
- ],
- "Karil's": [
-  "K"
- ],
- "Kandarin": [
-  "Kand",
-  "Kanda",
-  "Kan"
- ],
- "Karamja": [
-  "Karam"
- ],
- "King Black Dragon": [
-  "KBD"
- ],
- "Kill count": [
-  "KC"
- ],
- "Karil's crossbow": [
-  "KCB",
-  "Kbow",
-  "KXB"
- ],
- "Keldagrim": [
-  "Kelda",
-  "Keld"
- ],
- "Weight": [
-  "KG"
- ],
- "Kiteshield": [
-  "Kite"
- ],
- "Kodai wand": [
-  "Kodai"
- ],
- "Karambwan paste": [
-  "(kp)"
- ],
- "Kalphite Queen": [
-  "KQ"
- ],
- "Karil's leatherskirt": [
-  "KSkirt"
- ],
- "Karil's leathertop": [
-  "KTop"
- ],
  "TzTok-Jad": [
   "Jad"
  ],
- "Tzrek-jad": [
+ "TzRek-Jad": [
   "Jad"
  ],
  "JalTok-Jad": [
@@ -2500,12 +2459,6 @@
   "Neit",
   "Neitz"
  ],
- "Helm of neitiznot": [
-  "Nezzy",
-  "Nez",
-  "Neit",
-  "Neitz"
- ],
  "Helm of Neitiznot": [
   "Nezzy",
   "Nez",
@@ -2527,7 +2480,7 @@
  ],
  "Noxious halberd": [
   "Nhally",
-  "Nelly"
+  "Nally"
  ],
  "Nitroglycerin": [
   "Nitro"
@@ -2601,9 +2554,6 @@
  ],
  "main": [
   "Main"
- ],
- "dual macuahuitl": [
-  "Maracas"
  ],
  "free for all": [
   "Mass(ing)"
@@ -3265,7 +3215,7 @@
  "Experience rate": [
   "EHP"
  ],
- "Eldritch nightmare staff": [
+ "Eldritch Nightmare staff": [
   "Eldritch",
   "Eld"
  ],
